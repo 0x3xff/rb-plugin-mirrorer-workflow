@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-28T13:02:05.726Z",
+  "updatedAt": "2026-11-30T15:30:40.103Z",
   "plugins": {
     "96645663824840": {
       "id": "96645663824840",
       "name": "Sine VFX",
       "creator": "RoPotat0",
       "file": "plugins/Sine-VFX-96645663824840.rbxm",
-      "size": 1433726,
-      "sha256": "8ff768f1c4921a179b77cb538b3e87419d731708aacf17f6e960c1f50e4a7d44",
-      "assetUpdatedUtc": "2026-11-28T03:10:56.529Z",
+      "size": 1433944,
+      "sha256": "f581dd4495f478de02e65d187e24f5945fc61a5809185ebfa5a87afd0273d0bf",
+      "assetUpdatedUtc": "2026-11-30T00:39:23.503Z",
       "firstSeen": "2026-11-13T16:35:28.547Z",
-      "lastChanged": "2026-11-28T13:02:05.726Z",
-      "lastChecked": "2026-11-28T13:02:05.726Z",
+      "lastChanged": "2026-11-30T15:30:40.103Z",
+      "lastChecked": "2026-11-30T15:30:40.103Z",
       "storeUrl": "https://create.roblox.com/store/asset/96645663824840"
     }
   },
